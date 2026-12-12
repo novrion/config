@@ -1,2 +1,5 @@
 [flavor]
 dark = "tokyonight"
+
+[indicator]
+padding = { open = "█", close = "█" }
