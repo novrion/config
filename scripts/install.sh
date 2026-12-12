@@ -11,6 +11,7 @@ cp -r btop "$HOME/.config/"
 cp -r yazi "$HOME/.config/"
 
 ./scripts/packages.sh
+./scripts/skills.sh
 cp .zshrc "$HOME/.zshrc"
 ./scripts/store_git_credentials.sh
 
